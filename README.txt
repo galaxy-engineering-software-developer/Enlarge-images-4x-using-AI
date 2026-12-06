@@ -1,7 +1,7 @@
 AI高解像度化（ローカル版） Real-ESRGAN
 ========================================
 
-起動ファイル: UPSCALE_GUI.exe  ← 最初にこれ（GUI版）
+起動ファイル: UPSCALE_GUI.exe
 
 使い方（GUI）
 ------------
@@ -9,7 +9,7 @@ AI高解像度化（ローカル版） Real-ESRGAN
 2. UPSCALE_GUI.exe をダブルクリック
 3. 画像をウィンドウにドラッグ＆ドロップ（または Add Files / Add Folder）
 4. モデルを選ぶ
-   「写真 x4」= 写真・フィギュア写真用（realesrgan-x4plus）← mei16.jpg はこれ
+   「写真 x4」= 写真・フィギュア写真用（realesrgan-x4plus)
    「アニメ・イラスト x4」= アニメ・イラスト用（realesrgan-x4plus-anime）
    「高速 x4」= 高速・軽量（realesr-animevideov3）
 5. 「高解像度化スタート x4」を押す。結果は output フォルダ（変更可）に
